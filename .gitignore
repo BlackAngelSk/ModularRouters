@@ -34,3 +34,4 @@ mcmodsrepo
 **/.cache
 
 repo/
+graphify-out/
